@@ -6,7 +6,7 @@ const LatestOffer = () => {
     <div className=''>
       <div className="container">
 
-               <div className='flex gap-[212px] items-center bg-black p-16 rounded-[62px] justify-center '>
+               <div className='flex gap-53 items-center bg-black p-10 rounded-[62px] justify-center '>
 
              <h1 className='text-[40px] leading-11.25 font-bold text-white'>STAY UPTO DATE ABOUT <span className=' block'>OUR LATEST OFFERS</span> </h1>
               <div className=''>

@@ -69,8 +69,8 @@ const Card = ({imgsrc,title,price,disprice,disparcent,id,productdetels}) => {
   return (
     <>
 
-        <div className=' group '>
-          <div className=' relative  overflow-hidden'>
+        <div className=' group'>
+          <div className=' relative  overflow-hidden  rounded-3xl '>
             <img src={imgsrc} onClick={productdettels} className='w-73.75 h-70 bg-[#F0EEED]' alt="" />
              <button onClick={addtocart} className='py-3 px-6 bg-black text-white mx-auto  absolute -bottom-12 group-hover:bottom-0 w-full duration-300 ease-linear'>add to cart</button>
           </div>

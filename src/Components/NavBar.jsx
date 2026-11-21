@@ -51,10 +51,10 @@ const NavBar = () => {
                         <li className=' cursor-pointer' onClick={()=>navigate('/newarrivales')} >New Arrivals</li>
                         <li>Brands</li>
                       </ul>
-                      <div className=' relative  '>
-                      <input type="text" placeholder='search your products' onChange={handalechange} className='py-4 px-13 outline-none bg-[#F0F0F0] rounded-[62px]' />
+                      <div className=' relative cursor-pointer '>
+                      <input type="text" placeholder='search your products' onChange={handalechange} className=' cursor-pointer py-4 px-13 outline-none bg-[#F0F0F0] rounded-[62px]' />
                       <div className='flex gap-3 items-center absolute top-5.5 left-6 outline-none focus:outline-none border-none focus:border-none'>
-                        <IoSearchSharp className='text-[#00000066] text-[16px]' />
+                        <IoSearchSharp className='text-[#00000066] text-[16px] ' />
                       </div>
                       </div>
 
